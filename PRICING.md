@@ -54,11 +54,12 @@
 
 ## 付款方式
 
-- 爱发电：<链接>
-- 微信赞赏码：<放图>
-- Gumroad：<链接>
 
-付款后请把订单号发到 <你的邮箱 / 微信>，24 小时内发你 Pro 版 zip + 导入教程。
+- 微信赞赏码（随手支持 ☕）：
+
+<img src="assets/wechat-reward.png" width="220" alt="微信赞赏码">
+
+付款后请把订单号发到 <madefitful@qq.com / Wechat:JasonZhangiscooll>，24 小时内发你 Pro 版 zip + 导入教程。
 
 ---
 
